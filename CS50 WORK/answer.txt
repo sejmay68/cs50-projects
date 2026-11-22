@@ -1,0 +1,21 @@
+sort1 Uses:
+
+How do you know?:
+reversed5000: 0.115s
+random5000: 0.136s
+sorted5000: 0.036s
+-----------------------
+reversed10000: 0.297s
+random10000: 0.230s
+-----------------------
+reversed50000: 4.937 s
+random50000:5.416 s
+sorted50000: 
+sort2 Uses:
+
+How do you know?:
+
+sort3 Uses:
+
+How do you know?:
+

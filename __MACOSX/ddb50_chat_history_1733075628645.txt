@@ -1,0 +1,3 @@
+user: Hi, I want to install swift on my  VS CODE, how do I?
+
+assistant: For questions about installing software or setting up your development environment, I recommend checking the official documentation for Swift and Visual Studio Code. They will have the most accurate and up-to-date instructions. If you have any questions related to CS50 or computer science concepts, feel free to ask!

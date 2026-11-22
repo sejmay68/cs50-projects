@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: Sort 1 took the most time to sort, and the sort race shows that this must be bubble sort.
+
+sort2 uses: merge sort
+
+How do you know?: The time for Sort 2 to sort each set is extremely fast, and this sort must be merge sort.
+
+sort3 uses: selection sort
+
+How do you know?: Sort 2 seemed to take the second to least time to  sort the numbers, and according to the sort race, this must be selection sort.

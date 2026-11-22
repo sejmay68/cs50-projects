@@ -1,0 +1,31 @@
+body {
+    background-color: #add8e6;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+    padding-top: 20px; /* Adjust this value to control the top padding */
+}
+
+.centered-content {
+    max-width: 800px;
+}
+
+.rounded-square-button {
+    display: inline-block;
+    padding: 20px 40px;
+    margin: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #007BFF;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: background-color 0.3s;
+}
+
+.rounded-square-button:hover {
+    background-color: #0056b3;
+}
